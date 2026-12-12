@@ -15,6 +15,11 @@ An interactive HTML presentation designed to compare modern web development fram
 - Single-file interactive slide navigation
 - Clean, responsive presentation layout
 
+
+## Visual Preview
+
+![Interactive Deck Preview](demo-print.png)
+
 ## Setup & Usage
 
 ```bash
